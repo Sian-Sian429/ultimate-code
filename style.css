@@ -1,0 +1,55 @@
+body {
+    text-align: center;      /* 文字和按鈕水平置中 */
+    background-color: #25313e; /* 深灰藍色的背景 */
+    font-family: Arial;      
+    padding-top: 50px;        /* 內容跟頂部保持距離 */
+}
+/* 標題的樣式 */
+h1 {
+    color: #607489;
+    margin-bottom: 30px;
+}
+
+/* 遊戲狀態顯示區 */
+textarea {
+    width: 350px;          
+    height: 300px;          
+    padding: 20px;          /* 讓文字不要黏著邊框 */
+    border: 2px solid #444; /* 深色的邊框 */
+    border-radius: 10px;    /* 圓角設計 */
+    background-color: #191919; /* 黑色背景模仿螢幕感 */
+    color: #00FF00;         /* 螢光綠色文字駭客或終端機的感覺 */
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace; /* 使用等寬字體 */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5); /* 加上陰影有立體感 */
+    resize: none;           /* 禁止使用者手動調整框框大小 */
+}
+
+/* 所有按鈕的共同樣式 */
+button {
+    padding: 12px 25px;
+    margin: 15px 10px;      /* 按鈕之間的間距 */
+    color: white;           /* 文字顏色 */
+    border: none;           /* 去掉預設邊框 */
+    border-radius: 5px;     /* 微圓角 */
+    font-size: 16px;
+    cursor: pointer;        /* 滑鼠移上去會變成手指符號 */
+    transition: 0.3s;       /* 增加動畫效果 */
+}
+
+#guessByYourself {
+    background-color: #fd9409;
+}
+
+#BruteForceAttack {
+    background-color: #9b59b6; 
+}
+
+#BisectionMethod {
+    background-color: #3498db; 
+}
+
+/* 滑鼠移上去時變暗 */
+button:hover {
+    filter: brightness(85%);
+}
